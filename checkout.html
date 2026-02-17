@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout - Explorer Sales</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <h1>Explorer Sales</h1>
+    <p>Checkout (Cash on Delivery)</p>
+
+    <div class="nav">
+      <a href="index.html">Home</a>
+      <a href="cart.html">Cart</a>
+    </div>
+  </header>
+
+  <section class="checkout-section">
+    <h2>Place Your COD Order</h2>
+
+    <form id="orderForm" class="checkout-form">
+      <label>Full Name</label>
+      <input type="text" id="name" required />
+
+      <label>Mobile Number</label>
+      <input type="tel" id="mobile" required />
+
+      <label>Full Address</label>
+      <textarea id="address" required></textarea>
+
+      <label>City</label>
+      <input type="text" id="city" required />
+
+      <label>Pincode</label>
+      <input type="text" id="pincode" required />
+
+      <h3>Total Payable: ₹<span id="checkoutTotal">0</span></h3>
+
+      <button class="btn" type="submit">Place Order (COD)</button>
+    </form>
+
+    <p id="successMsg" class="success-msg"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
